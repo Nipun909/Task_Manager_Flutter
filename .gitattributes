@@ -1,0 +1,9 @@
+# Ignore web and build files from language stats
+build/* linguist-vendored
+web/* linguist-vendored
+*.html linguist-vendored
+*.js linguist-vendored
+*.css linguist-vendored
+
+# Count Dart files correctly
+*.dart linguist-language=Dart
